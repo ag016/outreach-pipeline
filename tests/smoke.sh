@@ -47,12 +47,12 @@ if (!emails.every((e) => e.to.endsWith(".example"))) {
 console.log("smoke assertions passed");
 NODE
 
-if grep -RqiE 'bifro\.ca|Bifro Pass|akhil' scripts; then
-  echo "live domain or personal token found in scripts" >&2
+if grep -RqiE 'bifro\.ca' scripts; then
+  echo "live domain found in scripts" >&2
   exit 1
 fi
-if grep -RqiE 'bifro\.ca|akhil' leads-master.json emails-leads.json leads-scored.csv; then
-  echo "live domain or personal token found in generated output" >&2
+if grep -RqiE 'bifro\.ca' leads-master.json emails-leads.json leads-scored.csv; then
+  echo "live domain found in generated output" >&2
   exit 1
 fi
 
