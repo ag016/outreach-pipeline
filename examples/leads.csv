@@ -1,0 +1,7 @@
+email,company,name,city,country,what,role,summary,source,website,status,phone
+dana@acme.example,Acme Windows,Dana,Toronto,CA,Windows and doors,Owner,Owns the business,Referral,https://acme.example,qualified,416-555-0001
+sam@beta.example,Beta HVAC,Sam,Vancouver,CA,HVAC,Marketing manager,Runs paid ads,LinkedIn,https://beta.example,contacted,604-555-0002
+priya@gamma.example,Gamma Digital,Priya,Bengaluru,IN,Performance marketing agency,Founder,We run Meta ads for D2C brands,Website,https://gamma.example,qualified,91-98765-43210
+lee@delta.example,Delta SaaS,Lee,Austin,US,B2B SaaS,Head of growth,Google Ads and content,Webinar,https://delta.example,,+1-512-555-0003
+dana@acme.example,Acme Windows,Dana,Toronto,CA,Windows and doors,Owner,Duplicate row,Referral,https://acme.example,qualified,416-555-0001
+,Epsilon Studio,Eve,Montreal,CA,Creative studio,Founder,No email yet,Website,https://epsilon.example,,

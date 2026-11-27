@@ -1,0 +1,21 @@
+{
+  "name": "outreach-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small, inspectable cold-outreach pipeline: merge leads, classify, score, enrich, check ad destinations, send via Resend, and suppress opt-outs.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "leads": "node scripts/prepare-leads.mjs",
+    "score": "node scripts/score-leads.mjs",
+    "enrich": "node scripts/enrich-leads.mjs",
+    "check-links": "node scripts/check-broken-links.mjs",
+    "fetch-ads": "node scripts/fetch-meta-ads.mjs",
+    "unsubscribe": "node scripts/unsubscribe.mjs",
+    "send": "node scripts/send.mjs",
+    "test": "bash tests/smoke.sh"
+  }
+}

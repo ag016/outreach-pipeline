@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.secrets/
+.DS_Store
+Thumbs.db
+*.log
+
+# Node
+node_modules/
+coverage/
+
+# Lead data and generated pipeline files
+leads/*.csv
+!leads/.gitkeep
+leads-master.json
+leads-enrich.json
+leads-enriched.json
+leads-enrich-failed.json
+leads-report.csv
+leads-scored.csv
+emails-leads.json
+send-state.json
+unsubscribed.json
+ads.json
+report.json
